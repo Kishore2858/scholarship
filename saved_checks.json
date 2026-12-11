@@ -1,0 +1,110 @@
+[
+    {
+        "checked_on": "2026-12-08",
+        "student": {
+            "name": "kishore",
+            "state": "Telangana",
+            "category": "OBC",
+            "annual_income": 180000.0,
+            "marks_percentage": 91.0
+        },
+        "eligible_scholarships": [
+            {
+                "name": "Demo National Merit Scholarship",
+                "amount": 30000,
+                "deadline": "2027-01-31",
+                "description": "Illustrative merit-based rule for project demonstration."
+            },
+            {
+                "name": "Demo Telangana Student Support",
+                "amount": 20000,
+                "deadline": "2027-02-15",
+                "description": "Illustrative state-specific rule; not an official scheme."
+            },
+            {
+                "name": "Demo Higher Education Grant",
+                "amount": 15000,
+                "deadline": "2027-03-10",
+                "description": "Illustrative category and income rule for testing."
+            },
+            {
+                "name": "Demo Academic Encouragement Award",
+                "amount": 10000,
+                "deadline": "2027-01-20",
+                "description": "Illustrative marks-based rule for testing."
+            }
+        ]
+    },
+    {
+        "checked_on": "2026-12-08",
+        "student": {
+            "name": "kishore",
+            "state": "Telangana",
+            "category": "OBC",
+            "annual_income": 100000.0,
+            "marks_percentage": 95.0
+        },
+        "eligible_scholarships": [
+            {
+                "name": "Demo National Merit Scholarship",
+                "amount": 30000,
+                "deadline": "2027-01-31",
+                "description": "Illustrative merit-based rule for project demonstration."
+            },
+            {
+                "name": "Demo Telangana Student Support",
+                "amount": 20000,
+                "deadline": "2027-02-15",
+                "description": "Illustrative state-specific rule; not an official scheme."
+            },
+            {
+                "name": "Demo Higher Education Grant",
+                "amount": 15000,
+                "deadline": "2027-03-10",
+                "description": "Illustrative category and income rule for testing."
+            },
+            {
+                "name": "Demo Academic Encouragement Award",
+                "amount": 10000,
+                "deadline": "2027-01-20",
+                "description": "Illustrative marks-based rule for testing."
+            }
+        ]
+    },
+    {
+        "checked_on": "2026-12-09",
+        "student": {
+            "name": "KISHORE",
+            "state": "Telangana",
+            "category": "OBC",
+            "annual_income": 100000.0,
+            "marks_percentage": 92.0
+        },
+        "eligible_scholarships": [
+            {
+                "name": "Demo National Merit Scholarship",
+                "amount": 30000,
+                "deadline": "2027-01-31",
+                "description": "Illustrative merit-based rule for project demonstration."
+            },
+            {
+                "name": "Demo Telangana Student Support",
+                "amount": 20000,
+                "deadline": "2027-02-15",
+                "description": "Illustrative state-specific rule; not an official scheme."
+            },
+            {
+                "name": "Demo Higher Education Grant",
+                "amount": 15000,
+                "deadline": "2027-03-10",
+                "description": "Illustrative category and income rule for testing."
+            },
+            {
+                "name": "Demo Academic Encouragement Award",
+                "amount": 10000,
+                "deadline": "2027-01-20",
+                "description": "Illustrative marks-based rule for testing."
+            }
+        ]
+    }
+]

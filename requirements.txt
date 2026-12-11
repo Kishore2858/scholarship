@@ -1,0 +1,4 @@
+# Main checker uses Python standard library only.
+# Optional portal discovery scraper:
+requests
+beautifulsoup4

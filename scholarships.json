@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Demo National Merit Scholarship",
+        "states": [],
+        "categories": [
+            "GENERAL",
+            "OBC",
+            "SC",
+            "ST",
+            "EWS"
+        ],
+        "max_family_income": 250000,
+        "min_marks": 75,
+        "amount": 30000,
+        "deadline": "2027-01-31",
+        "description": "Illustrative merit-based rule for project demonstration."
+    },
+    {
+        "name": "Demo Telangana Student Support",
+        "states": [
+            "Telangana"
+        ],
+        "categories": [
+            "OBC",
+            "SC",
+            "ST",
+            "EWS"
+        ],
+        "max_family_income": 300000,
+        "min_marks": 60,
+        "amount": 20000,
+        "deadline": "2027-02-15",
+        "description": "Illustrative state-specific rule; not an official scheme."
+    },
+    {
+        "name": "Demo Higher Education Grant",
+        "states": [],
+        "categories": [
+            "OBC",
+            "SC",
+            "ST"
+        ],
+        "max_family_income": 500000,
+        "min_marks": 65,
+        "amount": 15000,
+        "deadline": "2027-03-10",
+        "description": "Illustrative category and income rule for testing."
+    },
+    {
+        "name": "Demo Academic Encouragement Award",
+        "states": [
+            "Telangana",
+            "Andhra Pradesh"
+        ],
+        "categories": [],
+        "max_family_income": 400000,
+        "min_marks": 85,
+        "amount": 10000,
+        "deadline": "2027-01-20",
+        "description": "Illustrative marks-based rule for testing."
+    }
+]
